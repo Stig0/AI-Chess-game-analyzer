@@ -13,6 +13,16 @@ Possible output (python main.py):
 
 <img width="782" height="592" alt="output" src="https://github.com/user-attachments/assets/0d29337c-4c1b-4a10-8705-c9ee5480387c" />
 
+## Metrics
+
+ - The model finds only legal moves in a given position
+ - Accuracy and loss during learning model (50 epochs)
+
+## Possible enhancements
+ - Increase training sample size
+ - Split data into different styles (aggressive/defensive/etc.). Obviously, next moves depend on players, so the model could predict depending on the style of a considered player
+ - Theoretically, ChessBase can be added to create different models for each player
+
 ## Installation
 
 ### Using pip
