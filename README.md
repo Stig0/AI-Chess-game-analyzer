@@ -16,12 +16,14 @@ Possible output (python main.py):
 ## Metrics
 
  - The model finds only legal moves in a given position
- - Accuracy and loss during learning model (50 epochs)
+ - Accuracy and loss during model training (50 epochs)
 
 ## Possible enhancements
  - Increase training sample size
+ - Increase input parameters (e.g., player ELO ratings, time pressure, tournament situation, etc.)
  - Split data into different styles (aggressive/defensive/etc.). Obviously, next moves depend on players, so the model could predict depending on the style of a considered player
  - Theoretically, ChessBase can be added to create different models for each player
+ - Chess960 might be a potential direction of development
 
 ## Installation
 
