@@ -16,3 +16,4 @@ AI-powered chess position analyzer with move prediction capabilities.
 pip install -r requirements.txt
 
 python main.py
+<img width="782" height="592" alt="output" src="https://github.com/user-attachments/assets/0d29337c-4c1b-4a10-8705-c9ee5480387c" />
