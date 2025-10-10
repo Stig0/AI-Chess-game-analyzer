@@ -32,11 +32,6 @@ env/
 *.swo
 
 # Data files
-*.h5
-*.pkl
-*.pkl.gz
-models/
-*.csv
 *.png
 *.svg
 
