@@ -62,7 +62,7 @@ class ChessModelTrainer:
         )
         
         # Визуализация
-        self.visualizer.plot_training_history(history, "Базовая модель")
+        # self.visualizer.plot_training_history(history, "Базовая модель")
         
         # Сохранение
         model.save(save_path)
@@ -101,7 +101,7 @@ class ChessModelTrainer:
         )
         
         # Визуализация
-        self.visualizer.plot_training_history(history, "CNN модель")
+        # self.visualizer.plot_training_history(history, "CNN модель")
         
         # Сохранение
         model.save(save_path)
@@ -145,7 +145,7 @@ class ChessModelTrainer:
         )
         
         # Визуализация
-        self.visualizer.plot_training_history(history, "Модель с легальными ходами")
+        # self.visualizer.plot_training_history(history, "Модель с легальными ходами")
         
         # Сохранение
         model.save(save_path)
